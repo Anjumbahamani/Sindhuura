@@ -88,8 +88,8 @@ const WelcomeScr = () => {
       </div>
 
       {/* Footer */}
-      {/* <div className="w-full max-w-sm text-center space-y-6">
-        <div>
+      <div className="w-full max-w-sm text-center space-y-6">
+         {/* <div>
           <p className="text-[12px] text-gray-500">Best wishes,</p>
           <div className="flex items-center justify-center mt-1">
             <div className="w-14 h-14 rounded-full overflow-hidden border border-gray-200">
@@ -106,7 +106,7 @@ const WelcomeScr = () => {
               <p className="text-[10px] text-gray-500">Founder, Sindhuura</p>
             </div>
           </div>
-        </div>
+        </div>  */}
 
         <button
           onClick={() => navigate("/login")}
@@ -121,7 +121,7 @@ const WelcomeScr = () => {
         >
           Check or Update Your Privacy Settings
         </button>
-      </div> */}
+      </div>
     </div>
   );
 };
