@@ -88,7 +88,7 @@ const WelcomeScr = () => {
       </div>
 
       {/* Footer */}
-      <div className="w-full max-w-sm text-center space-y-6">
+      {/* <div className="w-full max-w-sm text-center space-y-6">
         <div>
           <p className="text-[12px] text-gray-500">Best wishes,</p>
           <div className="flex items-center justify-center mt-1">
@@ -121,7 +121,7 @@ const WelcomeScr = () => {
         >
           Check or Update Your Privacy Settings
         </button>
-      </div>
+      </div> */}
     </div>
   );
 };
